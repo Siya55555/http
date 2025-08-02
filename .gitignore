@@ -1,0 +1,23 @@
+# Build artifacts
+*.exe
+*.zip
+*.log
+
+# TDM-GCC compiler files
+TDM-GCC-64/
+
+# Go build cache
+*.o
+*.a
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp 
